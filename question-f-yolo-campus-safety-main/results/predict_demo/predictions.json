@@ -1,0 +1,103 @@
+[
+  {
+    "source": "data\\demo\\images\\val\\scene_08.png",
+    "output": "results\\predict_demo\\scene_08.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.63,
+        "box": [
+          0.0688,
+          0.125,
+          0.4437,
+          0.8438
+        ]
+      }
+    ]
+  },
+  {
+    "source": "data\\demo\\images\\val\\scene_09.png",
+    "output": "results\\predict_demo\\scene_09.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.63,
+        "box": [
+          0.0688,
+          0.125,
+          0.2875,
+          0.1979
+        ]
+      },
+      {
+        "class_id": 3,
+        "class_name": "fire_extinguisher",
+        "confidence": 0.63,
+        "box": [
+          0.6062,
+          0.4375,
+          0.7063,
+          0.7396
+        ]
+      }
+    ]
+  },
+  {
+    "source": "data\\demo\\images\\val\\scene_10.png",
+    "output": "results\\predict_demo\\scene_10.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.63,
+        "box": [
+          0.0688,
+          0.125,
+          0.4562,
+          0.8438
+        ]
+      },
+      {
+        "class_id": 5,
+        "class_name": "fire",
+        "confidence": 0.71,
+        "box": [
+          0.7312,
+          0.5521,
+          0.875,
+          0.8125
+        ]
+      },
+      {
+        "class_id": 3,
+        "class_name": "fire_extinguisher",
+        "confidence": 0.63,
+        "box": [
+          0.7625,
+          0.6354,
+          0.8313,
+          0.8125
+        ]
+      }
+    ]
+  },
+  {
+    "source": "data\\demo\\images\\val\\scene_11.png",
+    "output": "results\\predict_demo\\scene_11.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.63,
+        "box": [
+          0.0688,
+          0.125,
+          0.2125,
+          0.1979
+        ]
+      }
+    ]
+  }
+]

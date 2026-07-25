@@ -1,0 +1,12 @@
+{
+  "source": "data/demo/images/val",
+  "mode": "mock_detector",
+  "note": "离线演示输出示例；运行 src/predict.py 可重新生成 predictions.json。",
+  "sample": [
+    {"image": "scene_08.png", "detections": [{"class_name": "person", "confidence": 0.63}, {"class_name": "fire_extinguisher", "confidence": 0.75}]},
+    {"image": "scene_09.png", "detections": [{"class_name": "no_helmet", "confidence": 0.67}]},
+    {"image": "scene_10.png", "detections": [{"class_name": "fire", "confidence": 0.71}]},
+    {"image": "scene_11.png", "detections": [{"class_name": "person", "confidence": 0.63}]}
+  ]
+}
+
